@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/Goodluckigweze/banana-cake-perfect/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 [![reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/Goodluckigweze/banana-cake-perfect/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 
-One complete classic banana cake recipe built on one pound each of flour, butter, sugar, eggs and very ripe bananas, with every amount repeated in grams, mixing and baking steps with times and temperatures, two variation ideas and three fail-proof tips.
+One complete classic banana cake recipe built on one pound (454g) each of flour, butter, sugar, eggs and very ripe bananas, with every amount in grams, mixing and baking steps with times and temperatures, two variation ideas and three fail-proof tips — framed as the Sunday cake that emptied the table before the tea was poured.
 
 ## Run it
 
